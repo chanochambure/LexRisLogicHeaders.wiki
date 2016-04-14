@@ -5,3 +5,6 @@ https://www.allegro.cc/
 
 ENET:
 http://enet.bespin.org/
+
+IRRKLANG:
+http://www.ambiera.com/irrklang/
